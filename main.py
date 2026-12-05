@@ -32,7 +32,9 @@ def main() -> None:
     # reassurance that the replica is fine, and the twist that the
     # replica is faithfully copying the emptiness. If either half is
     # edited away, the line loses the joke, so the gate refuses it.
+    assert text.startswith("Don't worry"), "entry must open as a blurted reassurance"
     assert "replica is fine" in text, "entry must reassure about the replica"
+    assert "faithfully" in text, "entry must turn on the replica doing its job"
     assert "empty database" in text, "entry must name what was wiped"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:

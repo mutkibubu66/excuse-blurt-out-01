@@ -16,9 +16,9 @@ then the twist undoes it: the replica is doing its job perfectly,
 which is exactly the problem — it is faithfully copying the emptiness.
 
 Run: `python3 main.py` — asserts the gate (length, single line,
-non-empty, one complete sentence, no double spaces, and both halves
-of the joke present) before writing, then verifies the written file
-round-trips exactly.
+non-empty, one complete sentence, no double spaces, a blurted
+reassurance opening, and both halves of the joke present) before
+writing, then verifies the written file round-trips exactly.
 
 ---
 
